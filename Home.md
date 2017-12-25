@@ -1,6 +1,6 @@
-## Welcome to the ctakesspark wiki!
+# Welcome to the ctakesspark wiki!
 
-# Disclaimer:
+## Disclaimer:
 
 This project is by **_no means_** a fully spark-aware implementation of cTakes. It meant to fuse **cTakes processing engine** and **parallelism** provided by Spark/Hadoop to make cTakes work @ scale and access data stored in HDFS-like storage.
 
