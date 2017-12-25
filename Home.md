@@ -1,4 +1,4 @@
-Welcome to the ctakesspark wiki!
+## Welcome to the ctakesspark wiki!
 
 # Disclaimer:
 
